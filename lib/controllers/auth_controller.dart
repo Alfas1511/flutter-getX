@@ -37,7 +37,7 @@ class AuthController extends GetxController {
         'parent_password': password,
       });
       if (data['status'] == true) {
-        final userData = data['data']['user'];
+        final userData = data['data']['parentIn'];
         final authToken = data['data']['token'];
 
         token.value = authToken;
